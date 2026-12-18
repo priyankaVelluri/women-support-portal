@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 120" role="img" aria-labelledby="title description">
+  <title id="title">VAYUNI</title>
+  <desc id="description">VAYUNI Women Support and Awareness Portal</desc>
+  <!-- Woman profile -->
+  <path d="M38 104c3-20 14-34 31-43 12-7 21-16 21-29 0-13-9-23-22-23-17 0-31 13-35 33-3 16 2 34 14 47Z" fill="#68144f"/>
+  <path d="M61 28c8-11 20-16 34-12 16 5 26 20 22 37-2 8-8 15-16 20l-4 18c-8 11-23 16-38 13l-3-23c15-2 27-10 30-21 3-12-6-24-25-32Z" fill="#fff"/>
+  <path d="M60 29c10-13 26-18 42-11 12 5 20 16 20 29-8-8-18-12-29-12-11 0-22 5-31 14-2-7-3-13-2-20Z" fill="#68144f"/>
+  <path d="M91 51c11 1 20 5 27 12-9 0-16 2-22 8" fill="none" stroke="#68144f" stroke-width="3"/>
+  <path d="M118 63c5 2 8 5 10 9-5 1-9 0-13-2" fill="none" stroke="#68144f" stroke-width="2.5"/>
+  <path d="M108 54c4-1 8-1 11 1" fill="none" stroke="#68144f" stroke-width="2"/>
+  <path d="M54 104c8-17 20-27 36-31 15-4 28 1 38 14-18-5-31 1-40 20Z" fill="#b83d85"/>
+  <!-- Lotus -->
+  <path d="M97 103c-13-13-12-28 1-39 13 11 12 26-1 39Z" fill="#d06aa3"/>
+  <path d="M98 103c-24-4-35-16-34-34 18 3 30 15 34 34Z" fill="#68144f"/>
+  <path d="M98 103c24-4 35-16 34-34-18 3-30 15-34 34Z" fill="#68144f"/>
+  <path d="M98 103c-19 1-32 9-38 23 18 0 31-8 38-23Z" fill="#a83a78"/>
+  <path d="M98 103c19 1 32 9 38 23-18 0-31-8-38-23Z" fill="#a83a78"/>
+  <!-- Lotus accent -->
+  <g transform="translate(484 28)" fill="#be3a96">
+    <path d="M0 15C-10 11-15 3-13-7-5-5 1 2 0 15Z"/>
+    <path d="M0 15C-5 5-3-7 5-14 11-5 9 6 0 15Z"/>
+    <path d="M0 15C5 5 3-7-5-14-11-5-9 6 0 15Z"/>
+    <path d="M0 15C10 11 15 3 13-7 5-5-1 2 0 15Z"/>
+  </g>
+  <g transform="translate(132 4)">
+    <text x="0" y="66" fill="#68144f" font-family="Georgia,'Times New Roman',serif" font-size="62" letter-spacing="9">VAYUNI</text>
+    <path d="M2 79H354" stroke="#68144f" stroke-width="1.5"/>
+    <text x="0" y="101" fill="#68144f" font-family="Arial,Helvetica,sans-serif" font-size="15" letter-spacing="2.1">WOMEN SUPPORT &amp; AWARENESS</text>
+  </g>
+</svg>
